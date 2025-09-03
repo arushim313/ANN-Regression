@@ -1,0 +1,13 @@
+prefix=/Users/arushimishra/Documents/learning_vs_code/deep_learning_nlp/annclassification/ANN-Regression/venv
+exec_prefix=/Users/arushimishra/Documents/learning_vs_code/deep_learning_nlp/annclassification/ANN-Regression/venv
+libdir=/Users/arushimishra/Documents/learning_vs_code/deep_learning_nlp/annclassification/ANN-Regression/venv/lib
+sharedlibdir=/Users/arushimishra/Documents/learning_vs_code/deep_learning_nlp/annclassification/ANN-Regression/venv/lib
+includedir=/Users/arushimishra/Documents/learning_vs_code/deep_learning_nlp/annclassification/ANN-Regression/venv/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}

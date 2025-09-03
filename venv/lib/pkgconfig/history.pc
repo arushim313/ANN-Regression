@@ -1,0 +1,11 @@
+prefix=/Users/arushimishra/Documents/learning_vs_code/deep_learning_nlp/annclassification/ANN-Regression/venv
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: History
+Description: Gnu History library for managing previously-entered lines
+URL: http://tiswww.cwru.edu/php/chet/readline/rltop.html
+Version: 8.3
+Libs: -L${libdir} -lhistory
+Cflags: -I${includedir}
